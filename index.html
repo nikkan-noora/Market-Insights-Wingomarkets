@@ -551,14 +551,46 @@
       padding: 40px;
       color: var(--text-secondary);
     }
+    /* ===== Header Logo Integration ===== */
+.header-content {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.logo {
+  height: 48px;
+  width: auto;
+  flex-shrink: 0;
+}
+
+.header-text h1 {
+  font-size: 28px;
+  font-weight: 700;
+  margin-bottom: 4px;
+  color: white;
+}
+
+.header-text p {
+  font-size: 14px;
+  opacity: 0.9;
+  color: white;
+}
+
   </style>
 </head>
 <body>
   
-  <div class="dashboard-header">
-    <h1>PerplexiGrid | Interactive Analytics Dashboard</h1>
-    <p>Iran Online Brokerage Market Analysis - Wingo Markets Strategic Insights</p>
+<div class="dashboard-header">
+  <div class="header-content">
+    <img src="https://wingomarkets.com/_next/static/media/logo.18079789.svg" alt="Wingo Markets Logo" class="logo">
+    <div class="header-text">
+      <h1>Market Insights | Wingo Markets</h1>
+      <p>Iran Online Brokerage Market Analysis - Strategic Insights</p>
+    </div>
   </div>
+</div>
+
   
   <div class="filters-bar">
     <div class="filter-group">
